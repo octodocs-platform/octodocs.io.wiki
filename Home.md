@@ -1,5 +1,7 @@
 ## Useful external projects
 
+- https://playground.platejs.org/editor
+
 ### UI
 
 - https://beholdr.github.io/maska/v3/#/vanilla - input mask
@@ -9,7 +11,6 @@
 - https://github.com/brimdata/react-arborist - tree view
 - https://github.com/xyflow/xyflow - nodes flow connection
 - https://github.com/sgwilym/windups - awesome typewriter effect
-
 - https://github.com/tinyplex/tinybase - reactive local database
 
 ### Formatter
