@@ -13,6 +13,13 @@
 - https://github.com/sgwilym/windups - awesome typewriter effect
 - https://github.com/tinyplex/tinybase - reactive local database
 
+### Interesting components design
+https://uiverse.io/Shoh2008/big-deer-80
+https://uiverse.io/Mike11jr/soft-mayfly-11
+https://uiverse.io/RiccardoRapelli/jolly-chicken-91
+https://uiverse.io/Manish-Tamang/empty-firefox-58
+https://uiverse.io/Bodyhc/red-lionfish-43
+
 ### Formatter
 
 - https://github.com/dolanmiu/docx - .docx generator
